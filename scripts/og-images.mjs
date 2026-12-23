@@ -8,7 +8,7 @@
 // Needs Playwright with Chromium (`npm i -g playwright` or run via
 // `npx -p playwright node scripts/og-images.mjs`). Re-run after adding a page
 // or changing SITE.featureMonth.
-import { readFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, mkdirSync, existsSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -32,25 +32,48 @@ const read = (p) => readFileSync(join(root, p));
 const b64 = (p) => read(p).toString('base64');
 const site = readFileSync(join(root, 'lib/site.ts'), 'utf8');
 const month = site.match(/featureMonth: '([^']+)'/)[1];
+const localMonth = site.match(/human: '([^']+)'/)?.[1] ?? month;
 
-// Suburbs straight from lib/suburbs.ts so new suburbs get a card automatically.
-const suburbSrc = readFileSync(join(root, 'lib/suburbs.ts'), 'utf8');
-const suburbs = [...suburbSrc.matchAll(/slug: '([^']+)',\s*name: '([^']+)',\s*postcode: '(\d+)',\s*travelMins: (\d+)/g)].map(
-  ([, slug, name, postcode, mins]) => ({ slug, name, postcode, mins: Number(mins) })
-);
-if (suburbs.length === 0) throw new Error('No suburbs parsed from lib/suburbs.ts');
+// Every suburb that has a published page (content/<kind>/<slug>.json), with
+// drive times mirroring lib/geo.ts, so new suburbs get cards automatically.
+const areas = JSON.parse(readFileSync(join(root, 'data/areas.json'), 'utf8')).filter((a) => a.lat && a.lng);
+const has = (kind, slug) => existsSync(join(root, 'content', kind, `${slug}.json`));
+const R = { lat: -28.0023, lng: 153.4145 };
+const driveMins = (a) => {
+  const r = (d) => (d * Math.PI) / 180;
+  const h = Math.sin(r(R.lat - a.lat) / 2) ** 2 + Math.cos(r(a.lat)) * Math.cos(r(R.lat)) * Math.sin(r(R.lng - a.lng) / 2) ** 2;
+  const km = Math.max(12742 * Math.asin(Math.sqrt(h)) * 1.3, a.surfersKm ?? 0);
+  const kmh = km < 8 ? 32 : km < 25 ? 48 : 62;
+  const fixed = has('day-spa', a.slug) ? JSON.parse(readFileSync(join(root, 'content/day-spa', `${a.slug}.json`), 'utf8')).driveMins : undefined;
+  return fixed ?? (km < 1.5 ? 2 : Math.max(2, Math.round(((km / kmh) * 60 + 3) / 5) * 5));
+};
+const suburbs = areas.filter((a) => has('day-spa', a.slug)).map((a) => ({ ...a, mins: driveMins(a) }));
+const couples = areas.filter((a) => has('couples-massage', a.slug)).map((a) => ({ ...a, mins: driveMins(a) }));
+if (suburbs.length === 0) throw new Error('No suburb pages found in content/day-spa');
 
 const cards = [
   { out: 'day-spa-gold-coast.jpg', img: 'rejoovmeimage5.jpg', label: `Updated ${month} · 18 spas tested`, title: 'Day Spa Gold Coast,', accent: 'ranked.', sub: 'The best day spas from Coolangatta to Tamborine Mountain, booked, paid for and scored.' },
-  { out: 'day-spa.jpg', img: 'images/hero/gold-coast-hero.jpg', label: 'Local guides', title: 'Find a day spa', accent: 'near you.', sub: `${suburbs.length} Gold Coast suburb guides, by drive time to the #1 spa.` },
+  { out: 'day-spa.jpg', month: localMonth, img: 'images/hero/gold-coast-hero.jpg', label: 'Local guides', title: 'Find a day spa', accent: 'near you.', sub: `${suburbs.length} Gold Coast suburb guides, by drive time to the #1 spa.` },
   ...suburbs.map((s) => ({
     out: `day-spa-${s.slug}.jpg`,
     img: 'images/hero/gold-coast-hero.jpg',
+    month: localMonth,
     label: `Local guide · ${s.name} ${s.postcode}`,
     title: `Day Spa ${s.name}`,
     accent: '',
-    sub: s.mins === 0 ? `Home of the #1 day spa on the Gold Coast. Updated ${month}.` : `The best day spa near ${s.name}, ${s.mins} minutes away. Updated ${month}.`
+    sub: s.mins <= 2 ? `Home of the #1 day spa on the Gold Coast.` : `The best day spa near ${s.name}, about ${s.mins} minutes away.`
   })),
+  ...couples.map((s, i) => ({
+    out: `couples-massage-${s.slug}.jpg`,
+    img: ['rejoovmeimage3.jpg', 'rejoovmeimage5.jpg', 'rejoovmeimage4.jpg'][i % 3],
+    month: localMonth,
+    label: `Couples massage · ${s.name} ${s.postcode}`,
+    title: 'Couples Massage',
+    accent: s.name,
+    sub: s.mins <= 2 ? 'Side-by-side double rooms, right in Surfers Paradise.' : `A massage for two, about ${s.mins} minutes from ${s.name}.`
+  })),
+  { out: 'couples-massage-gold-coast.jpg', month: localMonth, img: 'rejoovmeimage3.jpg', label: 'Couples massage', title: 'Couples massage', accent: 'Gold Coast', sub: 'Massage for two in a double room, plus every couple-friendly spa, by suburb.' },
+  { out: 'day-spa-near-me-gold-coast.jpg', month: localMonth, img: 'images/hero/gold-coast-hero.jpg', label: 'Near me', title: 'Day spa', accent: 'near me.', sub: 'Find the closest top-ranked day spa from anywhere on the Gold Coast.' },
   { out: 'blog.jpg', img: 'rejoovmeimage3.jpg', label: 'Guides', title: 'The Day Spa', accent: 'Gold Coast blog', sub: 'Rankings, packages and prices, hens party ideas and in-depth reviews.' },
   { out: 'day-spa-packages-gold-coast.jpg', img: 'rejoovmeimage4.jpg', label: `Guide · ${month}`, title: 'Day spa packages,', accent: 'priced.', sub: 'What Gold Coast packages cost, what they include and which to book.' },
   { out: 'hens-party-gold-coast.jpg', img: 'rejoovmeimage3.jpg', label: 'Hens party guide', title: 'Hens party', accent: 'Gold Coast ideas', sub: 'Day spa groups, brunch, surf lessons and hinterland wineries.' },
@@ -91,7 +114,7 @@ p { margin-top: 26px; font-size: 25px; line-height: 1.4; color: #56625D; max-wid
   <h1 style="font-size:${c.size}px">${esc(c.title)}${c.accent ? ` <em>${esc(c.accent)}</em>` : ''}</h1>
   <p>${esc(c.sub)}</p>
 </div>
-<div class="foot"><span>dayspagoldcoast.com</span><span>${esc(month)}</span></div>
+<div class="foot"><span>dayspagoldcoast.com</span><span>${esc(c.month ?? month)}</span></div>
 <div class="arch"><img src="data:image/jpeg;base64,${b64('public/' + c.img)}"></div>
 </body></html>`;
 

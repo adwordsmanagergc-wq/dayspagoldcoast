@@ -1,0 +1,1493 @@
+[
+ {
+  "slug": "advancetown",
+  "name": "Advancetown",
+  "type": "Locality",
+  "postcode": "4211",
+  "population": 528,
+  "areaKm2": 63.6,
+  "lat": -28.0719,
+  "lng": 153.2791,
+  "wikiTitle": "Advancetown, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Advancetown,_Queensland",
+  "distances": [
+   "7.9 km SW of Nerang",
+   "18.4 km WSW of Southport",
+   "19.4 km WSW of Surfers Paradise",
+   "79.3 km SSE of Brisbane"
+  ],
+  "surfersKm": 19.4
+ },
+ {
+  "slug": "alberton",
+  "name": "Alberton",
+  "type": "Locality",
+  "postcode": "4207",
+  "population": 547,
+  "areaKm2": 17.0,
+  "lat": -27.7069,
+  "lng": 153.2688,
+  "wikiTitle": "Alberton, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Alberton,_Queensland",
+  "distances": [
+   "12.7 km E of Beenleigh",
+   "45.1 km N of Southport",
+   "46.4 km N of Surfers Paradise",
+   "45.5 km SSE of Brisbane"
+  ],
+  "surfersKm": 46.4
+ },
+ {
+  "slug": "arundel",
+  "name": "Arundel",
+  "type": "Suburb",
+  "postcode": "4214",
+  "population": 11171,
+  "areaKm2": 10.3,
+  "lat": -27.9386,
+  "lng": 153.3638,
+  "wikiTitle": "Arundel, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Arundel,_Queensland",
+  "distances": [
+   "8.2 km NW of Southport",
+   "12.1 km NNW of Surfers Paradise",
+   "66.9 km SSW of Brisbane"
+  ],
+  "surfersKm": 12.1
+ },
+ {
+  "slug": "ashmore",
+  "name": "Ashmore",
+  "type": "Suburb",
+  "postcode": "4214",
+  "population": 12415,
+  "areaKm2": 6.8,
+  "lat": -27.9891,
+  "lng": 153.3786,
+  "wikiTitle": "Ashmore, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Ashmore,_Queensland",
+  "distances": [
+   "4.9 km WSW of Southport",
+   "5.0 km WNW of Surfers Paradise",
+   "73.1 km SSE of Brisbane"
+  ],
+  "surfersKm": 5.0
+ },
+ {
+  "slug": "austinville",
+  "name": "Austinville",
+  "type": "Locality",
+  "postcode": "4213",
+  "population": 403,
+  "areaKm2": 21.3,
+  "lat": -28.1541,
+  "lng": 153.3099,
+  "wikiTitle": "Austinville, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Austinville,_Queensland",
+  "distances": [
+   "10.3 km SW of Mudgeeraba",
+   "14.5 km SW of Robina",
+   "23.8 km SW of Surfers Paradise",
+   "27.7 km SW of Southport",
+   "89.2 km SSE of Brisbane CBD"
+  ],
+  "surfersKm": 23.8
+ },
+ {
+  "slug": "benowa",
+  "name": "Benowa",
+  "type": "Suburb",
+  "postcode": "4217",
+  "population": 9889,
+  "areaKm2": 6.6,
+  "lat": -28.0083,
+  "lng": 153.3872,
+  "wikiTitle": "Benowa, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Benowa,_Queensland",
+  "distances": [
+   "3.8 km SW of Surfers Paradise",
+   "5.7 km SSW of Southport",
+   "75.3 km SSE of Brisbane"
+  ],
+  "surfersKm": 3.8
+ },
+ {
+  "slug": "biggera-waters",
+  "name": "Biggera Waters",
+  "type": "Suburb",
+  "postcode": "4216",
+  "population": 9973,
+  "areaKm2": 3.7,
+  "lat": -27.9308,
+  "lng": 153.3961,
+  "wikiTitle": "Biggera Waters, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Biggera_Waters,_Queensland",
+  "distances": [
+   "5.3 km N of Southport",
+   "9.0 km N of Surfers Paradise",
+   "70.0 km SE of Brisbane"
+  ],
+  "surfersKm": 9.0
+ },
+ {
+  "slug": "bilinga",
+  "name": "Bilinga",
+  "type": "Suburb",
+  "postcode": "4225",
+  "population": 1883,
+  "areaKm2": 2.6,
+  "lat": -28.1613,
+  "lng": 153.5086,
+  "wikiTitle": "Bilinga, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Bilinga,_Queensland",
+  "distances": [
+   "2.8 km WNW of Coolangatta",
+   "24.6 km SSE of Surfers Paradise",
+   "28.1 km SSE of Southport",
+   "98.6 km SSE of Brisbane"
+  ],
+  "surfersKm": 24.6
+ },
+ {
+  "slug": "bonogin",
+  "name": "Bonogin",
+  "type": "Locality",
+  "postcode": "4213",
+  "population": 4896,
+  "areaKm2": 38.7,
+  "lat": -28.1352,
+  "lng": 153.3583,
+  "wikiTitle": "Bonogin, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Bonogin,_Queensland",
+  "distances": [
+   "20.3 km SW of Surfers Paradise",
+   "22.7 km SSW of Southport",
+   "89.6 km SSE of Brisbane CBD"
+  ],
+  "surfersKm": 20.3
+ },
+ {
+  "slug": "broadbeach",
+  "name": "Broadbeach",
+  "type": "Suburb",
+  "postcode": "4218",
+  "population": 6786,
+  "areaKm2": 1.4,
+  "lat": -28.0272,
+  "lng": 153.4319,
+  "wikiTitle": "Broadbeach, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Broadbeach,_Queensland",
+  "distances": [
+   "4.3 km SSE of Surfers Paradise",
+   "8.2 km S of Southport",
+   "82.8 km SSE of Brisbane CBD",
+   "27 km N of Tweed Heads"
+  ],
+  "surfersKm": 4.3
+ },
+ {
+  "slug": "broadbeach-waters",
+  "name": "Broadbeach Waters",
+  "type": "Suburb",
+  "postcode": "4218",
+  "population": 8164,
+  "areaKm2": 5.3,
+  "lat": -28.0263,
+  "lng": 153.4172,
+  "wikiTitle": "Broadbeach Waters, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Broadbeach_Waters,_Queensland",
+  "distances": [
+   "3.8 km S of Surfers Paradise",
+   "6.9 km S of Southport",
+   "29 km NNW of Tweed Heads",
+   "82.1 km SSE of Brisbane CBD"
+  ],
+  "surfersKm": 3.8
+ },
+ {
+  "slug": "bundall",
+  "name": "Bundall",
+  "type": "Suburb",
+  "postcode": "4217",
+  "population": 4895,
+  "areaKm2": 3.9,
+  "lat": -28.0116,
+  "lng": 153.4052,
+  "wikiTitle": "Bundall, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Bundall,_Queensland",
+  "distances": [
+   "2.6 km SE of Surfers Paradise",
+   "6.0 km S of Southport",
+   "76.9 km SSE of Brisbane",
+   "30 km N of Tweed Heads"
+  ],
+  "surfersKm": 2.6
+ },
+ {
+  "slug": "burleigh-heads",
+  "name": "Burleigh Heads",
+  "type": "Suburb",
+  "postcode": "4220",
+  "population": 10572,
+  "areaKm2": null,
+  "lat": -28.1038,
+  "lng": 153.4355,
+  "wikiTitle": "Burleigh Heads, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Burleigh_Heads,_Queensland",
+  "distances": [
+   "13.4 km S of Surfers Paradise",
+   "18.8 km S of Southport",
+   "87.9 km SSE of Brisbane",
+   "19 km NW of Tweed Heads"
+  ],
+  "surfersKm": 13.4
+ },
+ {
+  "slug": "burleigh-waters",
+  "name": "Burleigh Waters",
+  "type": "Suburb",
+  "postcode": "4220",
+  "population": 14556,
+  "areaKm2": 6.7,
+  "lat": -28.0875,
+  "lng": 153.4355,
+  "wikiTitle": "Burleigh Waters, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Burleigh_Waters,_Queensland",
+  "distances": [
+   "12.1 km S of Surfers Paradise",
+   "14.6 km S of Southport",
+   "88.9 km SSE of Brisbane CBD",
+   "20 km NW of Tweed Heads"
+  ],
+  "surfersKm": 12.1
+ },
+ {
+  "slug": "carrara",
+  "name": "Carrara",
+  "type": "Suburb",
+  "postcode": "4211",
+  "population": 13138,
+  "areaKm2": 13.9,
+  "lat": -28.0208,
+  "lng": 153.3694,
+  "wikiTitle": "Carrara, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Carrara,_Queensland",
+  "distances": [
+   "8.8 km WSW of Surfers Paradise",
+   "9.5 km SW of Southport",
+   "74.4 km SSE of Brisbane",
+   "31.8 km NW of Tweed Heads"
+  ],
+  "surfersKm": 8.8
+ },
+ {
+  "slug": "cedar-creek",
+  "name": "Cedar Creek",
+  "type": "Locality",
+  "postcode": "4207",
+  "population": 861,
+  "areaKm2": 25.9,
+  "lat": -27.8494,
+  "lng": 153.1974,
+  "wikiTitle": "Cedar Creek, Queensland (Logan & Gold Coast)",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Cedar_Creek,_Queensland_(Logan_&_Gold_Coast)",
+  "distances": [
+   "28.9 km S of Logan Central",
+   "47.3 km NW of Southport",
+   "50.5 km NW of Surfers Paradise",
+   "51.5 km S of Brisbane CBD"
+  ],
+  "surfersKm": 50.5
+ },
+ {
+  "slug": "clagiraba",
+  "name": "Clagiraba",
+  "type": "Locality",
+  "postcode": "4211",
+  "population": 651,
+  "areaKm2": 27.8,
+  "lat": -27.995,
+  "lng": 153.2441,
+  "wikiTitle": "Clagiraba, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Clagiraba,_Queensland",
+  "distances": [
+   "11.0 km W of Nerang",
+   "16.4 km SE of Tamborine Mountain",
+   "19.0 km W of Southport",
+   "21.0 km W of Surfers Paradise",
+   "73.9 km S of Brisbane"
+  ],
+  "surfersKm": 21.0
+ },
+ {
+  "slug": "clear-island-waters",
+  "name": "Clear Island Waters",
+  "type": "Suburb",
+  "postcode": "4226",
+  "population": 4395,
+  "areaKm2": 4.3,
+  "lat": -28.0419,
+  "lng": 153.3983,
+  "wikiTitle": "Clear Island Waters, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Clear_Island_Waters,_Queensland",
+  "distances": [
+   "6.6 km SSW of Surfers Paradise",
+   "10.6 km S of Southport",
+   "79.9 km SSE of Brisbane CBD"
+  ],
+  "surfersKm": 6.6
+ },
+ {
+  "slug": "coolangatta",
+  "name": "Coolangatta",
+  "type": "Suburb",
+  "postcode": "4225",
+  "population": 6491,
+  "areaKm2": 1.8,
+  "lat": -28.1708,
+  "lng": 153.5336,
+  "wikiTitle": "Coolangatta, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Coolangatta,_Queensland",
+  "distances": [
+   "23.8 km SSE of Surfers Paradise",
+   "29.0 km SSE of Southport",
+   "113 km SSE of Brisbane"
+  ],
+  "surfersKm": 23.8
+ },
+ {
+  "slug": "coombabah",
+  "name": "Coombabah",
+  "type": "Suburb",
+  "postcode": "4216",
+  "population": 10298,
+  "areaKm2": 13.2,
+  "lat": -27.9097,
+  "lng": 153.3711,
+  "wikiTitle": "Coombabah",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Coombabah",
+  "distances": [
+   "10 km N of Southport",
+   "14 km N of Surfers Paradise",
+   "67 km SSE of Brisbane",
+   "50 km NNW of Tweed Heads"
+  ],
+  "surfersKm": 14.0
+ },
+ {
+  "slug": "coomera",
+  "name": "Coomera",
+  "type": "Suburb",
+  "postcode": "4209",
+  "population": 20225,
+  "areaKm2": 24.6,
+  "lat": -27.8722,
+  "lng": 153.3147,
+  "wikiTitle": "Coomera, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Coomera,_Queensland",
+  "distances": [
+   "23.8 km N of Southport",
+   "27.0 km N of Surfers Paradise",
+   "57.7 km SE of Brisbane CBD",
+   "52.9 km NW of Tweed Heads"
+  ],
+  "surfersKm": 27.0
+ },
+ {
+  "slug": "currumbin",
+  "name": "Currumbin",
+  "type": "Suburb",
+  "postcode": "4223",
+  "population": 3278,
+  "areaKm2": 2.0,
+  "lat": -28.1363,
+  "lng": 153.4827,
+  "wikiTitle": "Currumbin, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Currumbin,_Queensland",
+  "distances": [
+   "11 km NW of Tweed Heads",
+   "23 km SSE of Surfers Paradise",
+   "25 km SSE of Southport",
+   "94 km SSE of Brisbane"
+  ],
+  "surfersKm": 23.0
+ },
+ {
+  "slug": "currumbin-valley",
+  "name": "Currumbin Valley",
+  "type": "Locality",
+  "postcode": "4223",
+  "population": 2084,
+  "areaKm2": 35.0,
+  "lat": -28.2016,
+  "lng": 153.4,
+  "wikiTitle": "Currumbin Valley, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Currumbin_Valley,_Queensland",
+  "distances": [
+   "19.0 km W of Coolangatta",
+   "35.3 km S of Surfers Paradise",
+   "39.1 km S of Southport",
+   "101 km SSE of Brisbane"
+  ],
+  "surfersKm": 35.3
+ },
+ {
+  "slug": "currumbin-waters",
+  "name": "Currumbin Waters",
+  "type": "Suburb",
+  "postcode": "4223",
+  "population": 9797,
+  "areaKm2": 9.9,
+  "lat": -28.1575,
+  "lng": 153.4686,
+  "wikiTitle": "Currumbin Waters, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Currumbin_Waters,_Queensland",
+  "distances": [
+   "10.2 km NNW of Coolangatta",
+   "24.2 km S of Surfers Paradise",
+   "26.8 km S of Southport",
+   "96.3 km SSE of Brisbane"
+  ],
+  "surfersKm": 24.2
+ },
+ {
+  "slug": "elanora",
+  "name": "Elanora",
+  "type": "Suburb",
+  "postcode": "4221",
+  "population": 12539,
+  "areaKm2": 8.9,
+  "lat": -28.1327,
+  "lng": 153.4497,
+  "wikiTitle": "Elanora, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Elanora,_Queensland",
+  "distances": [
+   "20.9 km S of Surfers Paradise",
+   "23.3 km S of Southport",
+   "92.7 km SSE of Brisbane CBD"
+  ],
+  "surfersKm": 20.9
+ },
+ {
+  "slug": "gaven",
+  "name": "Gaven",
+  "type": "Locality",
+  "postcode": "4211",
+  "population": 1638,
+  "areaKm2": 6.7,
+  "lat": -27.9536,
+  "lng": 153.3352,
+  "wikiTitle": "Gaven, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Gaven,_Queensland",
+  "distances": [
+   "11.1 km NW of Southport",
+   "13.9 km NW of Surfers Paradise",
+   "67.5 km SSE of Brisbane"
+  ],
+  "surfersKm": 13.9
+ },
+ {
+  "slug": "gilberton",
+  "name": "Gilberton",
+  "type": "Locality",
+  "postcode": "4208",
+  "population": 31,
+  "areaKm2": 8.0,
+  "lat": -27.7425,
+  "lng": 153.2738,
+  "wikiTitle": "Gilberton, Queensland (Gold Coast)",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Gilberton,_Queensland_(Gold_Coast)",
+  "distances": [
+   "11.3 km ESE of Beenleigh",
+   "38.9 km NNW of Southport",
+   "42.1 km NNW of Southport",
+   "44.2 km SSE of Brisbane"
+  ],
+  "surfersKm": null
+ },
+ {
+  "slug": "gilston",
+  "name": "Gilston",
+  "type": "Locality",
+  "postcode": "4211",
+  "population": 2669,
+  "areaKm2": 9.4,
+  "lat": -28.03,
+  "lng": 153.3097,
+  "wikiTitle": "Gilston, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Gilston,_Queensland",
+  "distances": [
+   "9.0 km S of Nerang",
+   "16.1 km SW of Southport",
+   "17 km WSW of Surfers Paradise",
+   "76.9 km SSE of Brisbane"
+  ],
+  "surfersKm": 17.0
+ },
+ {
+  "slug": "guanaba",
+  "name": "Guanaba",
+  "type": "Locality",
+  "postcode": "4210",
+  "population": 852,
+  "areaKm2": 22.1,
+  "lat": -27.9375,
+  "lng": 153.2411,
+  "wikiTitle": "Guanaba, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Guanaba,_Queensland",
+  "distances": [
+   "25.4 km WNW of Southport",
+   "27.5 km WNW of Surfers Paradise",
+   "72.3 km SSE of Brisbane CBD"
+  ],
+  "surfersKm": 27.5
+ },
+ {
+  "slug": "helensvale",
+  "name": "Helensvale",
+  "type": "Suburb",
+  "postcode": "4212",
+  "population": 18949,
+  "areaKm2": 21.6,
+  "lat": -27.9008,
+  "lng": 153.3377,
+  "wikiTitle": "Helensvale, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Helensvale,_Queensland",
+  "distances": [
+   "18.7 km NNW of Surfers Paradise",
+   "63.9 km SSE of Brisbane",
+   "12.7 km NW of Southport",
+   "42.6 km NNW of Tweed Heads"
+  ],
+  "surfersKm": 18.7
+ },
+ {
+  "slug": "highland-park",
+  "name": "Highland Park",
+  "type": "Suburb",
+  "postcode": "4211",
+  "population": 6576,
+  "areaKm2": 3.9,
+  "lat": -28.0144,
+  "lng": 153.3344,
+  "wikiTitle": "Highland Park, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Highland_Park,_Queensland",
+  "distances": [
+   "5.5 km S of Nerang",
+   "11.9 km SW of Surfers Paradise",
+   "12.8 km SW of Southport",
+   "74.5 km SSE of Brisbane"
+  ],
+  "surfersKm": 11.9
+ },
+ {
+  "slug": "hollywell",
+  "name": "Hollywell",
+  "type": "Suburb",
+  "postcode": "4216",
+  "population": 2930,
+  "areaKm2": 2.9,
+  "lat": -27.8955,
+  "lng": 153.3994,
+  "wikiTitle": "Hollywell, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Hollywell,_Queensland",
+  "distances": [
+   "9.0 km N of Southport",
+   "12.5 km N of Surfers Paradise",
+   "67.7 km SE of Brisbane CBD",
+   "51.8 km NNW of Tweed Heads"
+  ],
+  "surfersKm": 12.5
+ },
+ {
+  "slug": "hope-island",
+  "name": "Hope Island",
+  "type": "Suburb",
+  "postcode": "4212",
+  "population": 14522,
+  "areaKm2": 14.2,
+  "lat": -27.8669,
+  "lng": 153.3619,
+  "wikiTitle": "Hope Island, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Hope_Island,_Queensland",
+  "distances": [
+   "15.7 km NNW of Southport",
+   "19.1 km NNW of Surfers Paradise",
+   "61.2 km SE of Brisbane CBD"
+  ],
+  "surfersKm": 19.1
+ },
+ {
+  "slug": "jacobs-well",
+  "name": "Jacobs Well",
+  "type": "Suburb",
+  "postcode": "4208",
+  "population": 2882,
+  "areaKm2": 14.2,
+  "lat": -27.7861,
+  "lng": 153.3613,
+  "wikiTitle": "Jacobs Well, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Jacobs_Well,_Queensland",
+  "distances": [
+   "10.8 km NE of Pimpama",
+   "35.3 km N of Southport",
+   "38.5 km N of Surfers Paradise",
+   "56.3 km SE of Brisbane CBD"
+  ],
+  "surfersKm": 38.5
+ },
+ {
+  "slug": "kingsholme",
+  "name": "Kingsholme",
+  "type": "Locality",
+  "postcode": "4208",
+  "population": 782,
+  "areaKm2": 20.1,
+  "lat": -27.823,
+  "lng": 153.2352,
+  "wikiTitle": "Kingsholme, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Kingsholme,_Queensland",
+  "distances": [
+   "35.6 km NNW of Southport",
+   "38 km NNW of Surfers Paradise",
+   "52.7 km SSE of Brisbane CBD"
+  ],
+  "surfersKm": 38.0
+ },
+ {
+  "slug": "labrador",
+  "name": "Labrador",
+  "type": "Suburb",
+  "postcode": "4215",
+  "population": 18643,
+  "areaKm2": 5.7,
+  "lat": -27.9458,
+  "lng": 153.4008,
+  "wikiTitle": "Labrador, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Labrador,_Queensland",
+  "distances": [
+   "3.4 km N of Southport",
+   "7.4 km NNW of Surfers Paradise",
+   "45.9 km NNW of Tweed Heads",
+   "72.7 km SSE of Brisbane CBD"
+  ],
+  "surfersKm": 7.4
+ },
+ {
+  "slug": "lower-beechmont",
+  "name": "Lower Beechmont",
+  "type": "Locality",
+  "postcode": "4211",
+  "population": 1067,
+  "areaKm2": 16.5,
+  "lat": -28.0458,
+  "lng": 153.2422,
+  "wikiTitle": "Lower Beechmont, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Lower_Beechmont,_Queensland",
+  "distances": [
+   "24.9 km WSW of Surfers Paradise",
+   "87.4 km SSE of Brisbane"
+  ],
+  "surfersKm": 24.9
+ },
+ {
+  "slug": "luscombe",
+  "name": "Luscombe",
+  "type": "Locality",
+  "postcode": "4207",
+  "population": 265,
+  "areaKm2": 17.0,
+  "lat": -27.7894,
+  "lng": 153.2024,
+  "wikiTitle": "Luscombe, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Luscombe,_Queensland",
+  "distances": [
+   "42.7 km NW of Southport",
+   "45 km NW of Surfers Paradise",
+   "45.9 km SSE of Brisbane CBD"
+  ],
+  "surfersKm": 45.0
+ },
+ {
+  "slug": "main-beach",
+  "name": "Main Beach",
+  "type": "Suburb",
+  "postcode": "4217",
+  "population": 3998,
+  "areaKm2": 7.0,
+  "lat": -27.9788,
+  "lng": 153.425,
+  "wikiTitle": "Main Beach, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Main_Beach,_Queensland",
+  "distances": [
+   "2.7 km N of Surfers Paradise",
+   "2.8 km E of Southport",
+   "75.9 km SE of Brisbane CBD",
+   "34 km N of Tweed Heads"
+  ],
+  "surfersKm": 2.7
+ },
+ {
+  "slug": "maudsland",
+  "name": "Maudsland",
+  "type": "Locality",
+  "postcode": "4210",
+  "population": 8073,
+  "areaKm2": 14.5,
+  "lat": -27.9408,
+  "lng": 153.2808,
+  "wikiTitle": "Maudsland, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Maudsland,_Queensland",
+  "distances": [
+   "19.4 km WNW of Southport",
+   "22.6 km NW of Surfers Paradise",
+   "65.7 km SSE of Brisbane CBD"
+  ],
+  "surfersKm": 22.6
+ },
+ {
+  "slug": "mermaid-beach",
+  "name": "Mermaid Beach",
+  "type": "Suburb",
+  "postcode": "4218",
+  "population": 7329,
+  "areaKm2": 1.5,
+  "lat": -28.0483,
+  "lng": 153.4369,
+  "wikiTitle": "Mermaid Beach, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Mermaid_Beach,_Queensland",
+  "distances": [
+   "6.0 km SSE of Surfers Paradise",
+   "11.8 km S of Southport",
+   "26.6 km NNW of Tweed Heads",
+   "84.7 km SSE of Brisbane"
+  ],
+  "surfersKm": 6.0
+ },
+ {
+  "slug": "mermaid-waters",
+  "name": "Mermaid Waters",
+  "type": "Suburb",
+  "postcode": "4218",
+  "population": 13088,
+  "areaKm2": 7.1,
+  "lat": -28.0497,
+  "lng": 153.423,
+  "wikiTitle": "Mermaid Waters, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Mermaid_Waters,_Queensland",
+  "distances": [
+   "6.8 km S of Surfers Paradise",
+   "82.8 km SSE of Brisbane",
+   "10 km S of Southport",
+   "25 km NNW of Tweed Heads"
+  ],
+  "surfersKm": 6.8
+ },
+ {
+  "slug": "merrimac",
+  "name": "Merrimac",
+  "type": "Suburb",
+  "postcode": "4226",
+  "population": 7212,
+  "areaKm2": 9.0,
+  "lat": -28.0511,
+  "lng": 153.3744,
+  "wikiTitle": "Merrimac, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Merrimac,_Queensland",
+  "distances": [
+   "10.4 km SW of Surfers Paradise",
+   "14.7 km SSW of Southport",
+   "27.1 km NW of Tweed Heads",
+   "78.7 km SSE of Brisbane"
+  ],
+  "surfersKm": 10.4
+ },
+ {
+  "slug": "miami",
+  "name": "Miami",
+  "type": "Suburb",
+  "postcode": "4220",
+  "population": 7445,
+  "areaKm2": 3.0,
+  "lat": -28.0675,
+  "lng": 153.4366,
+  "wikiTitle": "Miami, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Miami,_Queensland",
+  "distances": [
+   "8.5 km S of Surfers Paradise",
+   "12.3 km S of Southport",
+   "15.4 km NNW of Coolangatta",
+   "17.4 km NNW of Tweed Heads",
+   "91.1 km SSE of Brisbane"
+  ],
+  "surfersKm": 8.5
+ },
+ {
+  "slug": "molendinar",
+  "name": "Molendinar",
+  "type": "Suburb",
+  "postcode": "4214",
+  "population": 6450,
+  "areaKm2": 7.7,
+  "lat": -27.9736,
+  "lng": 153.3613,
+  "wikiTitle": "Molendinar, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Molendinar,_Queensland",
+  "distances": [
+   "5.7 km W of Southport",
+   "8.0 km NW of Surfers Paradise",
+   "72.5 km SE of Brisbane CBD"
+  ],
+  "surfersKm": 8.0
+ },
+ {
+  "slug": "mount-nathan",
+  "name": "Mount Nathan",
+  "type": "Locality",
+  "postcode": "4211",
+  "population": 1375,
+  "areaKm2": 14.6,
+  "lat": -27.9825,
+  "lng": 153.2675,
+  "wikiTitle": "Mount Nathan, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Mount_Nathan,_Queensland",
+  "distances": [
+   "11.7 km NW of Nerang",
+   "19.6 km W of Southport",
+   "21.7 km WNW of Surfers Paradise",
+   "70.3 km S of Brisbane"
+  ],
+  "surfersKm": 21.7
+ },
+ {
+  "slug": "mudgeeraba",
+  "name": "Mudgeeraba",
+  "type": "Suburb",
+  "postcode": "4213",
+  "population": 14578,
+  "areaKm2": 25.8,
+  "lat": -28.0791,
+  "lng": 153.3536,
+  "wikiTitle": "Mudgeeraba, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Mudgeeraba,_Queensland",
+  "distances": [
+   "14.3 km SSW of Surfers Paradise",
+   "19.2 km SSW of Southport",
+   "81.2 km SSE of Brisbane CBD"
+  ],
+  "surfersKm": 14.3
+ },
+ {
+  "slug": "natural-bridge",
+  "name": "Natural Bridge",
+  "type": "Locality",
+  "postcode": "4211",
+  "population": 90,
+  "areaKm2": 42.1,
+  "lat": -28.2205,
+  "lng": 153.2286,
+  "wikiTitle": "Natural Bridge, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Natural_Bridge,_Queensland",
+  "distances": [
+   "35.3 km SSW of Nerang",
+   "45.8 km SW of Southport",
+   "46.8 km SW of Surfers Paradise",
+   "107 km S of Brisbane"
+  ],
+  "surfersKm": 46.8
+ },
+ {
+  "slug": "nerang",
+  "name": "Nerang",
+  "type": "Suburb",
+  "postcode": "4211",
+  "population": 17048,
+  "areaKm2": 35.9,
+  "lat": -27.9902,
+  "lng": 153.3358,
+  "wikiTitle": "Nerang, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Nerang,_Queensland",
+  "distances": [
+   "11.9 km W of Southport",
+   "12.8 km W of Surfers Paradise",
+   "72.8 km SSE of Brisbane",
+   "33.2 km NW of Tweed Heads"
+  ],
+  "surfersKm": 12.8
+ },
+ {
+  "slug": "neranwood",
+  "name": "Neranwood",
+  "type": "Suburb",
+  "postcode": "4213",
+  "population": 79,
+  "areaKm2": 3.2,
+  "lat": -28.1172,
+  "lng": 153.3119,
+  "wikiTitle": "Neranwood, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Neranwood,_Queensland",
+  "distances": [
+   "12.4 km SW of Robina",
+   "21.3 km SSW of Surfers Paradise",
+   "24.7 km SSW of Southport",
+   "87.5 km SSE of Brisbane"
+  ],
+  "surfersKm": 21.3
+ },
+ {
+  "slug": "norwell",
+  "name": "Norwell",
+  "type": "Locality",
+  "postcode": "4208",
+  "population": 189,
+  "areaKm2": 26.1,
+  "lat": -27.7769,
+  "lng": 153.3125,
+  "wikiTitle": "Norwell, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Norwell,_Queensland",
+  "distances": [
+   "32.1 km NNW of Southport",
+   "34.5 km NNW of Surfers Paradise",
+   "50.7 km SE of Brisbane CBD"
+  ],
+  "surfersKm": 34.5
+ },
+ {
+  "slug": "numinbah-valley",
+  "name": "Numinbah Valley",
+  "type": "Locality",
+  "postcode": "4211",
+  "population": 212,
+  "areaKm2": 58.3,
+  "lat": -28.1472,
+  "lng": 153.2302,
+  "wikiTitle": "Numinbah Valley, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Numinbah_Valley,_Queensland",
+  "distances": [
+   "24.6 km SW of Nerang",
+   "35.1 km SW of Southport",
+   "36.1 km SW of Surfers Paradise",
+   "96 km SSE of Brisbane"
+  ],
+  "surfersKm": 36.1
+ },
+ {
+  "slug": "ormeau",
+  "name": "Ormeau",
+  "type": "Suburb",
+  "postcode": "4208",
+  "population": 15938,
+  "areaKm2": 16.4,
+  "lat": -27.7966,
+  "lng": 153.26,
+  "wikiTitle": "Ormeau, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Ormeau,_Queensland",
+  "distances": [
+   "30.0 km NNW of Southport",
+   "33.1 km NNW of Surfers Paradise",
+   "44.2 km SE of Brisbane CBD"
+  ],
+  "surfersKm": 33.1
+ },
+ {
+  "slug": "ormeau-hills",
+  "name": "Ormeau Hills",
+  "type": "Locality",
+  "postcode": "4208",
+  "population": 4521,
+  "areaKm2": 8.5,
+  "lat": -27.7988,
+  "lng": 153.2366,
+  "wikiTitle": "Ormeau Hills, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Ormeau_Hills,_Queensland",
+  "distances": [
+   "34.9 km NNW of Southport",
+   "37.2 km NNW of Surfers Paradise",
+   "52.0 km SSE of Brisbane CBD"
+  ],
+  "surfersKm": 37.2
+ },
+ {
+  "slug": "oxenford",
+  "name": "Oxenford",
+  "type": "Suburb",
+  "postcode": "4210",
+  "population": 12273,
+  "areaKm2": 13.9,
+  "lat": -27.9061,
+  "lng": 153.3038,
+  "wikiTitle": "Oxenford, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Oxenford,_Queensland",
+  "distances": [
+   "18.8 km NNW of Surfers Paradise",
+   "61.6 km SSE of Brisbane",
+   "15.3 km NW of Southport",
+   "45.1 km NNW of Tweed Heads"
+  ],
+  "surfersKm": 18.8
+ },
+ {
+  "slug": "pacific-pines",
+  "name": "Pacific Pines",
+  "type": "Suburb",
+  "postcode": "4211",
+  "population": 16664,
+  "areaKm2": 9.2,
+  "lat": -27.9402,
+  "lng": 153.3166,
+  "wikiTitle": "Pacific Pines, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Pacific_Pines,_Queensland",
+  "distances": [
+   "12.8 km WNW of Southport",
+   "16.0 km NW of Surfers Paradise",
+   "66.4 km SSE of Brisbane"
+  ],
+  "surfersKm": 16.0
+ },
+ {
+  "slug": "palm-beach",
+  "name": "Palm Beach",
+  "type": "Suburb",
+  "postcode": "4221",
+  "population": 16349,
+  "areaKm2": 6.3,
+  "lat": -28.1169,
+  "lng": 153.4658,
+  "wikiTitle": "Palm Beach, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Palm_Beach,_Queensland",
+  "distances": [
+   "19.2 km S of Surfers Paradise",
+   "92.2 km SSE of Brisbane",
+   "12 km NW of Tweed Heads"
+  ],
+  "surfersKm": 19.2
+ },
+ {
+  "slug": "paradise-point",
+  "name": "Paradise Point",
+  "type": "Suburb",
+  "postcode": "4216",
+  "population": 7062,
+  "areaKm2": 6.4,
+  "lat": -27.8802,
+  "lng": 153.3963,
+  "wikiTitle": "Paradise Point, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Paradise_Point,_Queensland",
+  "distances": [
+   "15.1 km N of Surfers Paradise",
+   "68 km SE of Brisbane",
+   "11 km N of Southport",
+   "52 km NNW of Tweed Heads"
+  ],
+  "surfersKm": 15.1
+ },
+ {
+  "slug": "parkwood",
+  "name": "Parkwood",
+  "type": "Suburb",
+  "postcode": "4214",
+  "population": 8837,
+  "areaKm2": 5.6,
+  "lat": -27.9547,
+  "lng": 153.3644,
+  "wikiTitle": "Parkwood, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Parkwood,_Queensland",
+  "distances": [
+   "11.0 km NW of Surfers Paradise",
+   "72.5 km SSE of Brisbane"
+  ],
+  "surfersKm": 11.0
+ },
+ {
+  "slug": "pimpama",
+  "name": "Pimpama",
+  "type": "Suburb",
+  "postcode": "4209",
+  "population": 24601,
+  "areaKm2": 41.4,
+  "lat": -27.8161,
+  "lng": 153.3177,
+  "wikiTitle": "Pimpama, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Pimpama,_Queensland",
+  "distances": [
+   "29.5 km NNW of Surfers Paradise",
+   "50.9 km SSE of Brisbane",
+   "29.8 km SE of Logan Central",
+   "54 km NNW of Tweed Heads"
+  ],
+  "surfersKm": 29.5
+ },
+ {
+  "slug": "reedy-creek",
+  "name": "Reedy Creek",
+  "type": "Suburb",
+  "postcode": "4227",
+  "population": 7412,
+  "areaKm2": 6.4,
+  "lat": -28.1144,
+  "lng": 153.4033,
+  "wikiTitle": "Reedy Creek, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Reedy_Creek,_Queensland",
+  "distances": [
+   "16.5 km SSW of Surfers Paradise",
+   "19.0 km NW of Tweed Heads",
+   "19.7 km S of Southport",
+   "85.7 km SSE of Brisbane"
+  ],
+  "surfersKm": 16.5
+ },
+ {
+  "slug": "robina",
+  "name": "Robina",
+  "type": "Suburb",
+  "postcode": "4226",
+  "population": 25659,
+  "areaKm2": 15.0,
+  "lat": -28.0708,
+  "lng": 153.395,
+  "wikiTitle": "Robina, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Robina,_Queensland",
+  "distances": [
+   "9.8 km SSW of Surfers Paradise",
+   "12.2 km SSW of Southport",
+   "84.4 km SSE of Brisbane CBD"
+  ],
+  "surfersKm": 9.8
+ },
+ {
+  "slug": "runaway-bay",
+  "name": "Runaway Bay",
+  "type": "Suburb",
+  "postcode": "4216",
+  "population": 9308,
+  "areaKm2": 7.4,
+  "lat": -27.9141,
+  "lng": 153.4005,
+  "wikiTitle": "Runaway Bay, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Runaway_Bay,_Queensland",
+  "distances": [
+   "7.3 km N of Southport",
+   "11.1 km N of Surfers Paradise",
+   "71.1 km SE of Brisbane",
+   "50 km NNW of Tweed Heads"
+  ],
+  "surfersKm": 11.1
+ },
+ {
+  "slug": "south-stradbroke",
+  "name": "South Stradbroke",
+  "type": "Locality",
+  "postcode": "4216",
+  "population": 142,
+  "areaKm2": 31.3,
+  "lat": -27.8333,
+  "lng": 153.4222,
+  "wikiTitle": "South Stradbroke Island, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/South_Stradbroke_Island,_Queensland",
+  "distances": [
+   "none shown"
+  ],
+  "surfersKm": null
+ },
+ {
+  "slug": "southport",
+  "name": "Southport",
+  "type": "Suburb",
+  "postcode": "4215",
+  "population": 36786,
+  "areaKm2": 15.6,
+  "lat": -27.9678,
+  "lng": 153.4136,
+  "wikiTitle": "Southport, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Southport,_Queensland",
+  "distances": [
+   "4.2 km N of Surfers Paradise",
+   "73.2 km SSE of Brisbane",
+   "36 km N of Tweed Heads"
+  ],
+  "surfersKm": 4.2
+ },
+ {
+  "slug": "springbrook",
+  "name": "Springbrook",
+  "type": "Locality",
+  "postcode": "4213",
+  "population": 705,
+  "areaKm2": 52.7,
+  "lat": -28.1838,
+  "lng": 153.2588,
+  "wikiTitle": "Springbrook, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Springbrook,_Queensland",
+  "distances": [
+   "36.2 km SW of Surfers Paradise",
+   "40.5 km SW of Southport",
+   "102 km S of Brisbane"
+  ],
+  "surfersKm": 36.2
+ },
+ {
+  "slug": "stapylton",
+  "name": "Stapylton",
+  "type": "Locality",
+  "postcode": "4207",
+  "population": 430,
+  "areaKm2": 15.0,
+  "lat": -27.7302,
+  "lng": 153.2447,
+  "wikiTitle": "Stapylton, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Stapylton,_Queensland",
+  "distances": [
+   "6.0 km ESE of Beenleigh",
+   "38.4 km NNW of Southport",
+   "38.8 km SE of Brisbane",
+   "40.7 km NNW of Surfers Paradise"
+  ],
+  "surfersKm": 40.7
+ },
+ {
+  "slug": "steiglitz",
+  "name": "Steiglitz",
+  "type": "Locality",
+  "postcode": "4207",
+  "population": 682,
+  "areaKm2": 11.4,
+  "lat": -27.7441,
+  "lng": 153.3533,
+  "wikiTitle": "Steiglitz, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Steiglitz,_Queensland",
+  "distances": [
+   "12.2 km NE of Ormeau",
+   "40.4 km N of Southport",
+   "41.4 km N of Surfers Paradise",
+   "53.5 km SE of Brisbane CBD"
+  ],
+  "surfersKm": 41.4
+ },
+ {
+  "slug": "surfers-paradise",
+  "name": "Surfers Paradise",
+  "type": "Suburb",
+  "postcode": "4217",
+  "population": 26412,
+  "areaKm2": 6.2,
+  "lat": -28.0,
+  "lng": 153.4166,
+  "wikiTitle": "Surfers Paradise",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Surfers_Paradise",
+  "distances": [
+   "31 km N of Tweed Heads",
+   "78 km S of Brisbane"
+  ],
+  "surfersKm": null
+ },
+ {
+  "slug": "tallai",
+  "name": "Tallai",
+  "type": "Suburb",
+  "postcode": "4213",
+  "population": 4465,
+  "areaKm2": 13.0,
+  "lat": -28.0677,
+  "lng": 153.3302,
+  "wikiTitle": "Tallai, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Tallai,_Queensland",
+  "distances": [
+   "17.5 km SW of Surfers Paradise",
+   "20.5 km SW of Southport",
+   "82.9 km SSE of Brisbane CBD"
+  ],
+  "surfersKm": 17.5
+ },
+ {
+  "slug": "tallebudgera",
+  "name": "Tallebudgera",
+  "type": "Suburb",
+  "postcode": "4228",
+  "population": 3826,
+  "areaKm2": 19.3,
+  "lat": -28.1488,
+  "lng": 153.4205,
+  "wikiTitle": "Tallebudgera, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Tallebudgera,_Queensland",
+  "distances": [
+   "8.4 km WNW of Tweed Heads",
+   "16.7 km S of Surfers Paradise",
+   "23.2 km S of Southport",
+   "90.5 km SSE of Brisbane"
+  ],
+  "surfersKm": 16.7
+ },
+ {
+  "slug": "tallebudgera-valley",
+  "name": "Tallebudgera Valley",
+  "type": "Locality",
+  "postcode": "4228",
+  "population": 1762,
+  "areaKm2": 60.1,
+  "lat": -28.1858,
+  "lng": 153.3627,
+  "wikiTitle": "Tallebudgera Valley, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Tallebudgera_Valley,_Queensland",
+  "distances": [
+   "9.4 km WSW of Elanora",
+   "22.5 km SSE of Surfers Paradise",
+   "25.0 km S of Southport",
+   "92.3 km SSE of Brisbane"
+  ],
+  "surfersKm": 22.5
+ },
+ {
+  "slug": "tugun",
+  "name": "Tugun",
+  "type": "Suburb",
+  "postcode": "4224",
+  "population": 7175,
+  "areaKm2": 3.0,
+  "lat": -28.1488,
+  "lng": 153.4936,
+  "wikiTitle": "Tugun, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Tugun,_Queensland",
+  "distances": [
+   "5.1 km NW of Coolangatta",
+   "19.9 km S of Surfers Paradise",
+   "24.0 km S of Southport",
+   "97 km SE of Brisbane"
+  ],
+  "surfersKm": 19.9
+ },
+ {
+  "slug": "upper-coomera",
+  "name": "Upper Coomera",
+  "type": "Suburb",
+  "postcode": "4209",
+  "population": 27180,
+  "areaKm2": 23.8,
+  "lat": -27.8786,
+  "lng": 153.2861,
+  "wikiTitle": "Upper Coomera, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Upper_Coomera,_Queensland",
+  "distances": [
+   "20.6 km NNW of Southport",
+   "23.9 km NNW of Surfers Paradise",
+   "55.5 km SE of Brisbane",
+   "51 km NW of Tweed Heads"
+  ],
+  "surfersKm": 23.9
+ },
+ {
+  "slug": "varsity-lakes",
+  "name": "Varsity Lakes",
+  "type": "Suburb",
+  "postcode": "4227",
+  "population": 16493,
+  "areaKm2": 5.9,
+  "lat": -28.08806,
+  "lng": 153.40972,
+  "wikiTitle": "Varsity Lakes",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Varsity_Lakes",
+  "distances": [
+   "13.0 km S of Surfers Paradise",
+   "15.4 km S of Southport",
+   "86.6 km SSE of Brisbane CBD",
+   "21.1 km NW of Tweed Heads"
+  ],
+  "surfersKm": 13.0
+ },
+ {
+  "slug": "willow-vale",
+  "name": "Willow Vale",
+  "type": "Locality",
+  "postcode": "4209",
+  "population": 2279,
+  "areaKm2": 21.5,
+  "lat": -27.8427,
+  "lng": 153.2647,
+  "wikiTitle": "Willow Vale, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Willow_Vale,_Queensland",
+  "distances": [
+   "4.0 km WNW of Upper Coomera",
+   "4.6 km SW of Pimpama",
+   "24.7 km NNW of Southport",
+   "27.9 km NNW of Surfers Paradise",
+   "54.7 km SSE of Brisbane CBD"
+  ],
+  "surfersKm": 27.9
+ },
+ {
+  "slug": "wongawallan",
+  "name": "Wongawallan",
+  "type": "Locality",
+  "postcode": "4210",
+  "population": 1415,
+  "areaKm2": 32.9,
+  "lat": -27.888,
+  "lng": 153.2375,
+  "wikiTitle": "Wongawallan, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Wongawallan,_Queensland",
+  "distances": [
+   "12.9 km NE of Tamborine Mountain",
+   "13.2 km SW of Upper Coomera",
+   "24.4 km NW of Southport",
+   "27.7 km NW of Surfers Paradise",
+   "67.8 km SE of Brisbane CBD"
+  ],
+  "surfersKm": 27.7
+ },
+ {
+  "slug": "woongoolba",
+  "name": "Woongoolba",
+  "type": "Locality",
+  "postcode": "4207",
+  "population": 282,
+  "areaKm2": 32.5,
+  "lat": -27.7277,
+  "lng": 153.3147,
+  "wikiTitle": "Woongoolba, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Woongoolba,_Queensland",
+  "distances": [
+   "8.2 km NE of Ormeau",
+   "16.7 km E of Beenleigh",
+   "36.5 km N of Southport",
+   "39.5 km N of Surfers Paradise",
+   "49.4 km SE of Brisbane CBD"
+  ],
+  "surfersKm": 39.5
+ },
+ {
+  "slug": "worongary",
+  "name": "Worongary",
+  "type": "Suburb",
+  "postcode": "4213",
+  "population": 6021,
+  "areaKm2": 14.1,
+  "lat": -28.0416,
+  "lng": 153.3377,
+  "wikiTitle": "Worongary, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Worongary,_Queensland",
+  "distances": [
+   "12.7 km SW of Surfers Paradise",
+   "13.7 km SW of Southport",
+   "75.4 km SSE of Brisbane CBD"
+  ],
+  "surfersKm": 12.7
+ },
+ {
+  "slug": "yatala",
+  "name": "Yatala",
+  "type": "Suburb",
+  "postcode": "4207",
+  "population": 1405,
+  "areaKm2": 14.0,
+  "lat": -27.7511,
+  "lng": 153.2174,
+  "wikiTitle": "Yatala, Queensland",
+  "wikiUrl": "https://en.wikipedia.org/wiki/Yatala,_Queensland",
+  "distances": [
+   "6.7 km SE of Beenleigh",
+   "35.7 km NW of Southport",
+   "38.8 km NW of Surfers Paradise",
+   "39.9 km SE of Brisbane CBD"
+  ],
+  "surfersKm": 38.8
+ }
+]

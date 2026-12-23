@@ -38,7 +38,12 @@ export function Footer() {
 
         <nav aria-label="Day spas by suburb" className="md:col-span-3">
           <h2 className="label">By suburb</h2>
-          <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-2.5 text-[15px]">
+          <ul className="mt-4 space-y-2.5 text-[15px]">
+            <li><Link href="/day-spa" className="hover:text-lagoon">Day spas in every suburb</Link></li>
+            <li><Link href="/couples-massage-gold-coast" className="hover:text-lagoon">Couples massage by suburb</Link></li>
+            <li><Link href="/day-spa-near-me-gold-coast" className="hover:text-lagoon">Day spa near me</Link></li>
+          </ul>
+          <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-2.5 border-t border-hairline pt-4 text-[15px]">
             {suburbs.map((s) => (
               <li key={s.slug}><Link href={`/day-spa/${s.slug}`} className="hover:text-lagoon">{s.name}</Link></li>
             ))}

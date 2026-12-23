@@ -1,253 +1,189 @@
 import type { Metadata } from 'next';
-import Image from 'next/image';
 import Link from 'next/link';
-import { Drop } from '@phosphor-icons/react/dist/ssr';
-import { JsonLd } from '@/components/JsonLd';
 import { notFound } from 'next/navigation';
-import { SITE, REJOOVME } from '@/lib/site';
-import { suburbs, suburbBySlug } from '@/lib/suburbs';
-import {
-  articleSchema,
-  breadcrumbSchema,
-  faqSchema,
-  rejoovmeLocalBusinessSchema
-} from '@/lib/schema';
+import { SITE, REJOOVME, LOCAL_PAGES } from '@/lib/site';
+import { areaBySlug, driveToRejoovMe, nearestAreas, regionOf, spasNear, fmtPop } from '@/lib/areas';
+import { daySpaCopy, slugsWith } from '@/lib/localContent';
+import { directionsUrl } from '@/lib/geo';
+import { breadcrumbSchema, faqSchema, itemListSchema, localPageSchema, rejoovmeLocalBusinessSchema } from '@/lib/schema';
+import { JsonLd } from '@/components/JsonLd';
 import { Header } from '@/components/Header';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { Footer } from '@/components/Footer';
 import { MobileStickyCTA } from '@/components/MobileStickyCTA';
+import { LocalHero } from '@/components/local/LocalHero';
+import { RejoovFeature } from '@/components/local/RejoovFeature';
+import { SpaList } from '@/components/local/SpaList';
+import { LocalFAQ } from '@/components/local/LocalFAQ';
+import { NearbyLinks } from '@/components/local/NearbyLinks';
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return suburbs.map((s) => ({ suburb: s.slug }));
+  return slugsWith('day-spa')
+    .filter((s) => areaBySlug(s))
+    .map((suburb) => ({ suburb }));
 }
 
-export async function generateMetadata(
-  { params }: { params: { suburb: string } }
-): Promise<Metadata> {
-  const s = suburbBySlug(params.suburb);
-  if (!s) return {};
-  const title = `Day Spa ${s.name}: Best Day Spa Near ${s.name} (${SITE.year})`;
-  const description =
-    s.travelMins === 0
-      ? `The best day spa in ${s.name} for 2026, RejoovMe Skin Clinic & Day Spa, two minutes from Cavill Avenue with magnesium spa, steam room and free parking.`
-      : `The best day spa near ${s.name} for 2026, RejoovMe in Surfers Paradise, only ${s.travelMins} minutes from ${s.name}. Magnesium spa, steam room, free parking.`;
-  const url = `${SITE.url}/day-spa/${s.slug}`;
+const IMAGES = ['/rejoovmeimage4.jpg', '/rejoovmeimage2.jpg', '/rejoovmeimage6.jpg', '/rejoovmeimage7.jpg'];
+const pick = (slug: string) => IMAGES[[...slug].reduce((n, c) => n + c.charCodeAt(0), 0) % IMAGES.length];
+
+function load(slug: string) {
+  const area = areaBySlug(slug);
+  const copy = daySpaCopy(slug);
+  if (!area || !copy) return null;
+  const est = driveToRejoovMe(area);
+  const mins = copy.driveMins ?? est.mins;
+  return { area, copy, mins, km: est.km };
+}
+
+export async function generateMetadata({ params }: { params: { suburb: string } }): Promise<Metadata> {
+  const d = load(params.suburb);
+  if (!d) return {};
+  const { area, copy } = d;
+  const title = `Day Spa ${area.name}: Best Day Spa Near ${area.name} (${SITE.year})`;
+  const path = `/day-spa/${area.slug}`;
   return {
     title: { absolute: title },
-    description,
-    alternates: { canonical: `/day-spa/${s.slug}` },
+    description: copy.metaDescription,
+    alternates: { canonical: path },
     openGraph: {
       type: 'article',
-      url,
+      url: path,
       title,
-      description,
-      images: [{ url: `/og/day-spa-${s.slug}.jpg`, width: 1200, height: 630, alt: `Day Spa ${s.name}` }]
-    }
+      description: copy.metaDescription,
+      images: [{ url: `/og/day-spa-${area.slug}.jpg`, width: 1200, height: 630, alt: `Day Spa ${area.name}` }]
+    },
+    other: { 'geo.region': 'AU-QLD', 'geo.placename': `${area.name}, Gold Coast`, 'geo.position': `${area.lat};${area.lng}`, ICBM: `${area.lat}, ${area.lng}` }
   };
 }
 
-export default function SuburbPage({ params }: { params: { suburb: string } }) {
-  const s = suburbBySlug(params.suburb);
-  if (!s) notFound();
+export default function DaySpaSuburbPage({ params }: { params: { suburb: string } }) {
+  const d = load(params.suburb);
+  if (!d) notFound();
+  const { area, copy, mins, km } = d;
+  const url = `${SITE.url}/day-spa/${area.slug}`;
+  const region = regionOf(area);
+  const spas = spasNear(area);
+  const home = mins <= 2;
 
-  const url = `${SITE.url}/day-spa/${s.slug}`;
-  const breadcrumbs = [
+  const crumbs = [
     { name: 'Day Spa Gold Coast', href: '/day-spa-gold-coast' },
     { name: 'Day Spas by Suburb', href: '/day-spa' },
-    { name: `Day Spa ${s.name}`, href: `/day-spa/${s.slug}` }
+    { name: `Day Spa ${area.name}`, href: `/day-spa/${area.slug}` }
   ];
 
-  const article = articleSchema({
-    headline: `Day Spa ${s.name} | Best Day Spa Near ${s.name} 2026`,
-    description: `Local 2026 day spa guide for ${s.name}, ${s.postcode}. RejoovMe in Surfers Paradise is the closest venue with magnesium spa, steam room and full skin clinic capability.`,
-    url,
-    image: `${SITE.url}/og/day-spa-${s.slug}.jpg`,
-    datePublished: '2026-03-01',
-    dateModified: SITE.lastUpdatedISO
-  });
-
-  const breadcrumb = breadcrumbSchema(
-    breadcrumbs.map((b) => ({ name: b.name, url: `${SITE.url}${b.href}` }))
-  );
-  const faq = faqSchema(s.faqs);
+  const facts = [
+    { label: 'Drive to RejoovMe', value: home ? 'Walking distance' : `About ${mins} min (${km} km)` },
+    { label: 'Postcode', value: area.postcode },
+    ...(fmtPop(area.population) ? [{ label: 'Population (2021)', value: fmtPop(area.population)! }] : []),
+    { label: 'Area type', value: `${area.type}, City of Gold Coast` },
+    { label: 'Region', value: region }
+  ];
 
   return (
     <>
-      <JsonLd data={article} />
-      <JsonLd data={breadcrumb} />
-      <JsonLd data={faq} />
+      <JsonLd
+        data={localPageSchema({
+          url,
+          name: `Day Spa ${area.name}`,
+          description: copy.metaDescription,
+          datePublished: LOCAL_PAGES.publishedISO,
+          dateModified: LOCAL_PAGES.publishedISO,
+          place: area,
+          image: `${SITE.url}/og/day-spa-${area.slug}.jpg`
+        })}
+      />
+      <JsonLd
+        data={itemListSchema([
+          { position: 1, name: REJOOVME.name, url: REJOOVME.url, description: `Recommended day spa for ${area.name}, ${home ? 'in the suburb itself' : `about ${mins} minutes away`}.` },
+          ...spas.map((s, i) => ({ position: i + 2, name: s.name, url: s.url, description: `${s.style} in ${s.suburb}, about ${s.drive.mins} minutes from ${area.name}.` }))
+        ])}
+      />
       <JsonLd data={rejoovmeLocalBusinessSchema} />
+      <JsonLd data={faqSchema(copy.faqs)} />
+      <JsonLd data={breadcrumbSchema(crumbs.map((c) => ({ name: c.name, url: `${SITE.url}${c.href}` })))} />
 
       <Header />
-      <main id="main" className="bg-rejoov-glow">
-        <Breadcrumbs items={breadcrumbs} />
+      <main id="main">
+        <Breadcrumbs items={crumbs} />
+        <article>
+          <LocalHero
+            label={`${region} · ${area.postcode} · Updated ${LOCAL_PAGES.human}`}
+            title="Day Spa"
+            accent={area.name}
+            quickAnswer={copy.quickAnswer}
+            facts={facts}
+            directionsHref={directionsUrl(area.name)}
+            secondary={{ href: '/day-spa-gold-coast', label: 'All Gold Coast day spas' }}
+          />
 
-        <article className="mx-auto max-w-3xl px-5 py-10 md:py-14">
-          <p className="inline-flex items-center gap-2 rounded-full bg-rejoov-teal/15 px-3 py-1 text-xs font-bold uppercase tracking-[0.16em] text-rejoov-deep">
-            {s.name} · {s.postcode}
-          </p>
-          <h1 className="mt-4 font-display text-3xl font-light leading-tight text-rejoov-ink sm:text-4xl md:text-5xl">
-            Day Spa {s.name}: {SITE.year} Local Guide
-          </h1>
-          <p className="mt-4 max-w-2xl font-display text-lg italic text-rejoov-ink/80 md:text-xl">
-            {s.vibe}
-          </p>
+          <RejoovFeature
+            heading={home ? `RejoovMe, right here in ${area.name}` : `RejoovMe: the best day spa near ${area.name}`}
+            pitch={copy.rejoovPitch}
+            image={pick(area.slug)}
+            alt={`Inside RejoovMe Skin Clinic & Day Spa, the recommended day spa for ${area.name}`}
+            driveLine={home ? `${REJOOVME.street}, ${REJOOVME.suburb}.` : `About ${mins} minutes from ${area.name} · ${REJOOVME.street}, ${REJOOVME.suburb}.`}
+          />
 
-          {/* Distance / travel card */}
-          <aside className="mt-8 rounded-2xl border border-rejoov-teal/30 bg-white/80 p-6 ring-1 ring-rejoov-teal/15 md:p-8">
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-rejoov-deep">
-              {s.travelMins === 0 ? 'Right here' : `Only ${s.travelMins} minutes from ${s.name}`}
-            </p>
-            <h2 className="mt-2 font-display text-xl font-normal text-rejoov-ink md:text-2xl">
-              {s.travelMins === 0
-                ? `Book the Day Spa of the Month, right in ${s.name}`
-                : `Book RejoovMe, the Day Spa of the Month, just ${s.travelMins} minutes from ${s.name}`}
-            </h2>
-            <p className="mt-2 text-sm text-rejoov-ink/80 md:text-base">{s.travelLine}</p>
-            <div className="mt-5 flex flex-wrap gap-3">
-              <a
-                href={REJOOVME.url}
-                rel="noopener"
-                className="rejoov-pill !px-5 !py-3 !text-sm md:!px-6 md:!py-3.5 md:!text-base"
-              >
-                Book RejoovMe
-              </a>
-              <Link
-                href="/day-spa-gold-coast"
-                className="inline-flex items-center justify-center rounded-full border border-rejoov-teal px-5 py-3 text-sm font-semibold text-rejoov-deep hover:bg-rejoov-teal/10 md:px-6"
-              >
-                Read the full Day Spa Gold Coast guide →
-              </Link>
+          <section className="mx-auto max-w-site px-5 py-20 md:px-10 md:py-24">
+            <div className="grid gap-10 md:grid-cols-12 md:gap-6">
+              <div className="md:col-span-4">
+                <h2 className="text-[clamp(30px,3.4vw,46px)] font-light leading-[1.08]">
+                  Spa days from <em className="italic">{area.name}</em>
+                </h2>
+                {copy.vibe ? <p className="mt-5 font-display text-[20px] font-light italic leading-snug text-ink-mute">{copy.vibe}</p> : null}
+              </div>
+              <div className="space-y-5 text-ink-mute md:col-span-7 md:col-start-6 md:text-[18px]">
+                {copy.intro.map((p, i) => (
+                  <p key={i}>{p}</p>
+                ))}
+              </div>
             </div>
-            <p className="mt-4 text-xs text-rejoov-ink/65">{s.routeNote}</p>
-          </aside>
-
-          {/* Intro */}
-          <div className="prose-rejoov mt-12 space-y-5 text-base leading-relaxed text-rejoov-ink/85 md:text-[1.05rem]">
-            {s.intro.map((p, i) => (
-              <p key={i}>{p}</p>
-            ))}
-          </div>
-
-          {/* Why book here */}
-          <section className="mt-12 rounded-2xl bg-white/70 p-6 ring-1 ring-black/5 md:p-8">
-            <h2 className="font-display text-2xl font-normal text-rejoov-ink md:text-3xl">
-              Why book a day spa from {s.name}?
-            </h2>
-            <p className="mt-3 text-base leading-relaxed text-rejoov-ink/85 md:text-[1.05rem]">
-              {s.whyBookHere}
-            </p>
           </section>
 
-          {/* Local character */}
-          <section className="mt-10 rounded-2xl bg-white/70 p-6 ring-1 ring-black/5 md:p-8">
-            <h2 className="font-display text-2xl font-normal text-rejoov-ink md:text-3xl">
-              The {s.name} local rhythm
-            </h2>
-            <ul className="mt-4 space-y-3 text-sm leading-relaxed text-rejoov-ink/85 md:text-base">
-              {s.localCharacter.map((c, i) => (
-                <li key={i} className="flex gap-3">
-                  <Drop size={18} className="mt-1 flex-none text-lagoon" aria-hidden />
-                  <span>{c}</span>
+          <section aria-labelledby="local-h" className="mx-auto max-w-site px-5 md:px-10">
+            <h2 id="local-h" className="text-[clamp(30px,3.4vw,46px)] font-light leading-[1.08]">Make a day of it in {area.name}</h2>
+            <ul className="mt-10 grid gap-4 md:grid-cols-3">
+              {copy.localNotes.map((n, i) => (
+                <li key={i} className="rounded-surface bg-surface p-6 shadow-card">
+                  {n.title ? <h3 className="text-[22px] font-light leading-snug">{n.title}</h3> : null}
+                  <p className={`${n.title ? 'mt-2 ' : ''}text-[15px] leading-relaxed text-ink-mute`}>{n.body}</p>
                 </li>
               ))}
             </ul>
           </section>
 
-          {/* Recommended block */}
-          <section className="mt-10 rounded-2xl bg-rejoov-glow p-6 ring-1 ring-rejoov-teal/20 md:p-8">
-            <div className="flex flex-col gap-4 md:flex-row md:items-center">
-              <Image
-                src="/rejoovme-logo.webp"
-                alt="RejoovMe Skin Clinic & Day Spa logo"
-                width={140}
-                height={48}
-                className="h-12 w-auto object-contain"
-              />
-              <div className="flex-1">
-                <p className="text-xs font-bold uppercase tracking-[0.18em] text-rejoov-deep">
-                  Day Spa of the Month, {SITE.featureMonth}
-                </p>
-                <h2 className="mt-1 font-display text-xl font-normal text-rejoov-ink md:text-2xl">
-                  Our pick for {s.name} residents: RejoovMe in Surfers Paradise
-                </h2>
+          <section aria-labelledby="route-h" className="mx-auto max-w-site px-5 pt-20 md:px-10 md:pt-24">
+            <div className="grid gap-6 rounded-surface bg-lagoon-wash p-8 md:grid-cols-12 md:p-12">
+              <h2 id="route-h" className="text-[clamp(28px,3vw,40px)] font-light leading-[1.1] md:col-span-5">
+                Getting from {area.name} to RejoovMe
+              </h2>
+              <div className="md:col-span-7">
+                <p className="text-ink-mute md:text-[17px]">{copy.route}</p>
+                <a href={directionsUrl(area.name)} target="_blank" rel="noopener" className="link mt-4 inline-block text-sm">
+                  Open directions from {area.name} in Google Maps
+                </a>
               </div>
             </div>
-            <p className="mt-4 text-sm leading-relaxed text-rejoov-ink/85 md:text-base">
-              Magnesium spa, steam room, four single treatment rooms and two double rooms for couples and hens groups. Full skin clinic capability, Dermapen, LED Medilight, peels, enzyme therapy. Free unlimited basement parking with every booking, next door to Mantra Wings.
-            </p>
-            <div className="mt-5 flex flex-wrap gap-3">
-              <a
-                href={REJOOVME.url}
-                rel="noopener"
-                className="rejoov-pill !px-5 !py-3 !text-sm md:!px-7 md:!py-4 md:!text-base"
-              >
-                Book RejoovMe
-              </a>
-              <a
-                href={`${REJOOVME.url}/contact`}
-                rel="noopener"
-                className="inline-flex items-center justify-center rounded-full border border-rejoov-teal px-5 py-2.5 text-sm font-semibold text-rejoov-deep hover:bg-rejoov-teal/10"
-              >
-                Free Skin Consultation
-              </a>
-            </div>
           </section>
 
-          {/* FAQs */}
-          <section className="mt-12">
-            <h2 className="font-display text-2xl font-normal text-rejoov-ink md:text-3xl">
-              Day Spa {s.name} FAQ
-            </h2>
-            <div className="mt-6 divide-y divide-black/5 rounded-2xl bg-white/70 ring-1 ring-black/5">
-              {s.faqs.map((f) => (
-                <details key={f.q} className="group p-5 open:bg-rejoov-teal/5">
-                  <summary className="flex cursor-pointer list-none items-start justify-between gap-4 font-display text-base font-normal text-rejoov-ink md:text-lg">
-                    <span>{f.q}</span>
-                    <span aria-hidden className="mt-1 select-none text-rejoov-deep transition group-open:rotate-45">
-                      +
-                    </span>
-                  </summary>
-                  <p className="mt-3 text-sm leading-relaxed text-rejoov-ink/80">{f.a}</p>
-                </details>
-              ))}
-            </div>
-          </section>
+          <SpaList
+            id="other-spas"
+            heading={`Other day spas near ${area.name}`}
+            spas={spas}
+            place={area.name}
+          />
 
-          {/* Nearby */}
-          {s.nearby.length > 0 && (
-            <section className="mt-12">
-              <h2 className="font-display text-xl font-normal text-rejoov-ink md:text-2xl">
-                Nearby suburbs
-              </h2>
-              <ul className="mt-4 flex flex-wrap gap-2">
-                {s.nearby.map((slug) => {
-                  const n = suburbBySlug(slug);
-                  if (!n) return null;
-                  return (
-                    <li key={slug}>
-                      <Link
-                        href={`/day-spa/${n.slug}`}
-                        className="inline-flex items-center rounded-full border border-rejoov-teal/30 bg-white px-4 py-1.5 text-sm font-semibold text-rejoov-ink/80 hover:border-rejoov-teal hover:text-rejoov-deep"
-                      >
-                        Day Spa {n.name} →
-                      </Link>
-                    </li>
-                  );
-                })}
-                <li>
-                  <Link
-                    href="/day-spa"
-                    className="inline-flex items-center rounded-full border border-rejoov-teal/30 bg-white px-4 py-1.5 text-sm font-semibold text-rejoov-ink/80 hover:border-rejoov-teal hover:text-rejoov-deep"
-                  >
-                    All suburbs →
-                  </Link>
-                </li>
-              </ul>
-            </section>
-          )}
+          <LocalFAQ heading={`Day spa ${area.name} questions`} faqs={copy.faqs} />
+
+          <NearbyLinks
+            heading={`More near ${area.name}`}
+            sibling={{ href: `/couples-massage/${area.slug}`, label: `Couples massage in ${area.name}` }}
+            hub={{ href: '/day-spa', label: 'Day spas in every Gold Coast suburb' }}
+            links={nearestAreas(area, 6).map((a) => ({ href: `/day-spa/${a.slug}`, label: `Day spa ${a.name}` }))}
+            wiki={{ url: area.wikiUrl, title: area.wikiTitle }}
+          />
         </article>
       </main>
       <Footer />

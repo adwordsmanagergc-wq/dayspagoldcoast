@@ -151,3 +151,46 @@ export const faqSchema = (
     acceptedAnswer: { '@type': 'Answer', text: f.a }
   }))
 });
+
+/**
+ * WebPage schema for a suburb page: `about` names the suburb as a Place
+ * (with geo, postcode and its Wikipedia entity via sameAs) so search and AI
+ * engines can tie the page to the right location.
+ */
+export const localPageSchema = (opts: {
+  url: string;
+  name: string;
+  description: string;
+  datePublished: string;
+  dateModified: string;
+  place: { name: string; postcode: string; lat: number; lng: number; wikiUrl: string };
+  image: string;
+}) => ({
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  '@id': `${opts.url}#webpage`,
+  url: opts.url,
+  name: opts.name,
+  description: opts.description,
+  inLanguage: SITE.locale,
+  isPartOf: { '@id': `${SITE.url}/#website` },
+  primaryImageOfPage: opts.image,
+  datePublished: opts.datePublished,
+  dateModified: opts.dateModified,
+  author: { '@type': 'Organization', '@id': `${SITE.url}/#organization`, name: SITE.name },
+  about: {
+    '@type': 'Place',
+    name: `${opts.place.name}, Queensland`,
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: opts.place.name,
+      postalCode: opts.place.postcode,
+      addressRegion: 'QLD',
+      addressCountry: 'AU'
+    },
+    geo: { '@type': 'GeoCoordinates', latitude: opts.place.lat, longitude: opts.place.lng },
+    containedInPlace: { '@type': 'City', name: 'Gold Coast', sameAs: 'https://en.wikipedia.org/wiki/Gold_Coast,_Queensland' },
+    sameAs: opts.place.wikiUrl
+  },
+  mentions: { '@type': 'HealthAndBeautyBusiness', name: REJOOVME.name, url: REJOOVME.url }
+});

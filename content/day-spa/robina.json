@@ -1,0 +1,38 @@
+{
+  "metaDescription": "From Robina, the day spa we recommend is RejoovMe in Surfers Paradise, about 15 minutes via Robina Parkway, with Pacific Fair handy on the drive home.",
+  "quickAnswer": "For Robina households, we recommend RejoovMe Skin Clinic & Day Spa in Surfers Paradise. The trip is about 15 minutes north-east via Robina Parkway, close enough to be easy yet far enough to feel like an outing, and Pacific Fair sits on the way home for a shopping stop.",
+  "vibe": "The planned-community polish of the central Gold Coast, Robina Town Centre, Bond University adjacency, and quiet residential streets that locals would not trade.",
+  "intro": [
+    "Robina is one of the most carefully planned suburbs on the Gold Coast, a mix of master-planned residential, the Robina Town Centre shopping precinct, Cbus Super Stadium, Robina Hospital and the campus adjacency of Bond University. The result is a suburb that runs to a different rhythm than the beach strip: more family-driven, more conscious of school catchments, more invested in its parks.",
+    "The Robina local tends to be a young family or a professional couple who moved across from the beach for the schools and the space. The Town Centre handles the practical commercial side; the Cellebrity Theatre and the lake circuit handle leisure.",
+    "Day spa options in Robina itself are limited to a few neighbourhood salons attached to the major centres. For the full clinical-and-bathing experience, the fifteen-minute drive north-east to Surfers Paradise is the standard play."
+  ],
+  "rejoovPitch": "Robina is the right distance from RejoovMe, close enough that the drive is unobjectionable, far enough that the spa booking feels like a proper outing. Locals tend to pair the trip with a lunch in Surfers Paradise or a visit to Pacific Fair on the way home.",
+  "localNotes": [
+    {
+      "body": "Robina Town Centre handles the suburb's shopping and dining baseline, a useful stop on the way back from a spa visit."
+    },
+    {
+      "body": "Bond University and Robina Hospital anchor the professional side of the suburb's demographic."
+    },
+    {
+      "body": "The lake circuit and the parkland walking trails are the local weekend ritual, pairs well with a magnesium spa booking the next day."
+    }
+  ],
+  "route": "Robina Parkway carries you north-east out of Robina to the Gold Coast Highway, which runs on into Surfers Paradise. RejoovMe neighbours Mantra Wings there, and parking underneath is complimentary and unlimited for anyone booked in.",
+  "faqs": [
+    {
+      "q": "Is there a day spa in Robina?",
+      "a": "Robina has neighbourhood beauty and skin salons but no venue with a full magnesium spa and steam room. Most Robina residents drive fifteen minutes north-east to RejoovMe in Surfers Paradise for the complete experience."
+    },
+    {
+      "q": "How long is the drive from Robina to Surfers Paradise?",
+      "a": "About fifteen minutes via Robina Parkway and the Gold Coast Highway. Allow twenty during peak Saturday or school holiday periods."
+    },
+    {
+      "q": "Can I combine a RejoovMe visit with Pacific Fair shopping?",
+      "a": "Comfortably, Pacific Fair is between Robina and Surfers Paradise, so the round trip naturally accommodates a shopping stop on the way home."
+    }
+  ],
+  "driveMins": 15
+}

@@ -15,7 +15,7 @@ export function SuburbGrid() {
             Find a day spa near you
           </h2>
           <p className="reveal text-ink-mute md:col-span-4 md:col-start-9">
-            Twelve local guides, plotted by drive time to the #1 spa in Surfers Paradise.
+            Twelve suburbs plotted by drive time to the #1 spa in Surfers Paradise. Every Gold Coast suburb has its own guide.
           </p>
         </div>
 
@@ -48,6 +48,12 @@ export function SuburbGrid() {
               </div>
             );
           })}
+        </div>
+
+        <div className="mt-12 flex flex-wrap gap-3">
+          <Link href="/day-spa" className="btn btn-primary">All suburb guides</Link>
+          <Link href="/day-spa-near-me-gold-coast" className="btn btn-ghost">Day spa near me</Link>
+          <Link href="/couples-massage-gold-coast" className="btn btn-ghost">Couples massage by suburb</Link>
         </div>
 
         {/* Phones: same data as a list */}

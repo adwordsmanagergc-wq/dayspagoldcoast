@@ -41,3 +41,6 @@ export const REJOOVME = {
   geo: { lat: -28.0023, lng: 153.4145 },
   rating: { value: 4.9, count: 312 }
 } as const;
+
+/** Date the suburb-level local pages were written (shown and used in schema). */
+export const LOCAL_PAGES = { publishedISO: '2026-12-23', human: 'December 2026' } as const;

@@ -7,6 +7,7 @@ const nav = [
   { href: '/day-spa-gold-coast#best-for', label: 'Best For' },
   { href: '/day-spa-gold-coast#prices', label: 'Prices' },
   { href: '/day-spa', label: 'By Suburb' },
+  { href: '/couples-massage-gold-coast', label: 'Couples' },
   { href: '/blog', label: 'Guides' }
 ];
 

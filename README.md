@@ -13,6 +13,14 @@ Motion layer (all honour `prefers-reduced-motion`):
 - `components/SpaFinder.tsx`: occasion filter with layout animation; every spa stays in the server HTML.
 - Price range chart bars grow in on view; one marquee (signature packages), paused on hover/focus.
 
+## Local pages (every Gold Coast suburb)
+
+- `/day-spa/[suburb]` and `/couples-massage/[suburb]`: one of each for all 80 suburbs and localities in the City of Gold Coast (Wikipedia's list, minus the uninhabited Southern Moreton Bay Islands). Hubs: `/day-spa`, `/couples-massage-gold-coast`, `/day-spa-near-me-gold-coast`.
+- Data: `data/areas.json` (postcode, 2021 population, coordinates, Wikipedia URL, infobox distance to Surfers Paradise). Copy: `content/day-spa/<slug>.json` and `content/couples-massage/<slug>.json`, written from each suburb's Wikipedia facts. A page is generated only when its copy file exists.
+- Drive times: `lib/geo.ts` estimates road time to RejoovMe; a `driveMins` field in a day-spa copy file overrides it.
+- Uniqueness: after `npm run build`, run `python3 scripts/similarity.py` (5-word shingle Jaccard over every pair of rendered pages; fails above 15%).
+- `/llms.txt`, `/sitemap.xml` and `/robots.txt` are generated from the same data, so new suburbs appear automatically.
+
 ## Stack
 
 - **Next.js 14** (App Router) + TypeScript

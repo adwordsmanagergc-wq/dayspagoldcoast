@@ -1,20 +1,26 @@
 import type { MetadataRoute } from 'next';
-import { SITE } from '@/lib/site';
-import { suburbs } from '@/lib/suburbs';
+import { SITE, LOCAL_PAGES } from '@/lib/site';
 import { posts } from '@/lib/posts';
+import { areaBySlug } from '@/lib/areas';
+import { slugsWith } from '@/lib/localContent';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const updated = new Date(SITE.lastUpdatedISO);
+  const local = new Date(LOCAL_PAGES.publishedISO);
   const url = (p: string) => `${SITE.url}${p}`;
+  const pages = (kind: 'day-spa' | 'couples-massage', priority: number) =>
+    slugsWith(kind)
+      .filter((s) => areaBySlug(s))
+      .sort()
+      .map((s) => ({ url: url(`/${kind}/${s}`), lastModified: local, changeFrequency: 'monthly' as const, priority }));
+
   return [
     { url: url('/day-spa-gold-coast'), lastModified: updated, changeFrequency: 'weekly', priority: 1 },
-    { url: url('/day-spa'), lastModified: updated, changeFrequency: 'monthly', priority: 0.8 },
-    ...suburbs.map((s) => ({
-      url: url(`/day-spa/${s.slug}`),
-      lastModified: updated,
-      changeFrequency: 'monthly' as const,
-      priority: 0.7
-    })),
+    { url: url('/day-spa-near-me-gold-coast'), lastModified: local, changeFrequency: 'monthly', priority: 0.9 },
+    { url: url('/couples-massage-gold-coast'), lastModified: local, changeFrequency: 'monthly', priority: 0.9 },
+    { url: url('/day-spa'), lastModified: local, changeFrequency: 'monthly', priority: 0.8 },
+    ...pages('day-spa', 0.7),
+    ...pages('couples-massage', 0.6),
     { url: url('/blog'), lastModified: updated, changeFrequency: 'weekly', priority: 0.7 },
     ...posts.map((p) => ({
       url: url(p.slug),
